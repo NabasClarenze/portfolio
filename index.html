@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h3>MyPortfolio</h3>
+    <div>
+        <a href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<header id="Home">
+    <img src="nabas.jpg" class="profile">
+    <h1>NABAS, CLARENZE S.</h1>
+    <p class="subtitle">Computer Science Student</p>
+</header>
+
+<!-- ABOUT -->
+<section id="About" class="reveal">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a Computer Science student passionate about web development,
+            machine learning, and system design. I enjoy building projects
+            that solve real-world problems and improve my skills.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="Projects" class="reveal">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card" onclick="OpenEM()">Entrepreneurial Mind</div>
+        <div class="card" onclick="OpenEmbedded()">Embeddded</div>
+        <div class="card" onclick="OpenML()">Multimedia</div>
+        <div class="card" onclick="OpenFP()">fundamentals of Programming</div>
+    </div>
+
+</section>
+
+<div id="EMModal" class="modal">
+    <span class="close" onclick="closeEM()">&times;</span>
+    <div class="modal-content">
+        <img src="intrep1.jpg">
+        <img src="intrep2.jpg">
+    </div>
+</div>
+
+<div id="FundamentalModal" class="modal">
+    <span class="close" onclick="closeFP()">&times;</span>
+    <div class="modal-content">
+        <img src="ip1.jpg">
+        <img src="ip2.jpg">
+    </div>
+</div>
+<div id="EmbeddedModal" class="modal">
+    <span class="close" onclick="closeEmbedded()">&times;</span>
+    <div class="modal-content">
+        <img src="embedded1.jpg">
+        <img src="embedded2.jpg">
+
+
+    </div>
+</div>
+<div id="multiModal" class="modal">
+    <span class="close" onclick="closeMulmed()">&times;</span>
+    <div class="modal-content">
+        <img src="mul1.jpg">
+        <img src="mul2.jpg">
+
+    </div>
+</div>
+
+<!-- CONTACT -->
+<section id="Contact" class="contact reveal">
+    <h2>Contact Me</h2>
+    <p>Email: clarenzesorianabas@gmail.com</p>
+    <p>Number: 09150040023</p>
+</section>
+
+<!-- LINK JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
